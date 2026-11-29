@@ -25,3 +25,7 @@ tmp
 /.claude/
 /.sitemap-cache/
 .inspectr
+.hallmark
+/.mcp.json
+.agents
+skills-lock.json
