@@ -29,3 +29,7 @@ tmp
 /.mcp.json
 .agents
 skills-lock.json
+
+# Local screenshot backups and review gallery
+.backups/ui-images/
+/.codex/config.toml
