@@ -3,7 +3,9 @@ title: Using Inspectr with Java Spring
 description: Forward HTTP traffic from Inspectr to a Spring Boot backend
 ---
 
+import { Image } from 'astro:assets';
 import { FlowBase, FlowIngress } from '../../../../components/DocFlows/FlowJava.jsx';
+import javaSpringCapture from '../../../../assets/examples/java-spring-inspectr.png';
 
 <FlowBase client:only="react" />
 
@@ -96,6 +98,9 @@ https://spring-demo.in-spectr.dev
 * View requests/responses in real time
 * Replay requests to your Spring controllers
 * Capture external events (e.g., webhooks) and forward them into your API
+
+
+<Image src={javaSpringCapture} alt="Inspectr showing a captured Spring Boot API response" />
 
 ---
 

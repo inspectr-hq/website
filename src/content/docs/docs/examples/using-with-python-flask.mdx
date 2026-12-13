@@ -4,7 +4,9 @@ title: Using Inspectr with Flask
 description: Debug your Flask APIs with Inspectr.
 ---
 
+import { Image } from 'astro:assets';
 import { FlowBase, FlowIngress } from '../../../../components/DocFlows/FlowFlask.jsx';
+import flaskCapture from '../../../../assets/examples/flask-inspectr.png';
 
 <FlowBase client:only="react" />
 
@@ -66,6 +68,9 @@ Inspectr will forward the request to Flask, capture the response, and show it in
 
 * Terminal log
 * Inspectr App UI: [http://localhost:4004](http://localhost:4004)
+
+
+<Image src={flaskCapture} alt="Inspectr showing a captured Flask API response" />
 
 ---
 

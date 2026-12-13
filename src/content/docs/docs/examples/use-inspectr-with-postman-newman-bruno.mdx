@@ -8,6 +8,7 @@ import { FlowBase, FlowIngress } from '../../../../components/DocFlows/FlowNode.
 import { Image } from 'astro:assets';
 import brunoRun from '../../../../assets/guides/bruno/bruno-run.png';
 import newmanRun from '../../../../assets/guides/newman/newman-run.png';
+import postmanNewmanBrunoCapture from '../../../../assets/examples/postman-newman-bruno-inspectr.png';
 
 [//]: # (## **Lost Visibility During Test Runs**)
 
@@ -131,3 +132,5 @@ Newman, Bruno, and Postman are excellent to easily **build** & **run** your requ
 Inspectr completes the picture by letting you **see** requests & responses - clearly, visually, and interactively.
 
 Instead of guessing what happened during a test run, you can open Inspectr and immediately explore, search, compare, and replay every call that went through.
+
+<Image src={postmanNewmanBrunoCapture} alt="Inspectr showing an API request captured during a Postman collection run" />

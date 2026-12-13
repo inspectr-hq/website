@@ -3,6 +3,8 @@ title: Handling Generic Webhooks
 description: Capture and debug generic webhook events using Inspectr
 ---
 
+import { Image } from 'astro:assets';
+import genericWebhookInspectr from '../../../../assets/guides/generic-webhook-inspectr.png';
 import FlowIngressWebhook from '../../../../components/DocFlows/FlowIngressWebhook.jsx';
 
 <FlowIngressWebhook client:only="react" />
@@ -74,6 +76,8 @@ Once the webhook is sent:
 * Open the **Inspectr App** in your browser
 * Filter by method, path, or timestamp
 * See full request body and headers
+
+<Image src={genericWebhookInspectr} alt="Inspectr capturing a generic webhook payload" />
 
 ---
 

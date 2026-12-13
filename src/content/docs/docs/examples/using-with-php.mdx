@@ -3,7 +3,9 @@ title: Using Inspectr with PHP
 description: Debug and expose a PHP backend with Inspectr
 ---
 
+import { Image } from 'astro:assets';
 import { FlowBase, FlowIngress } from '../../../../components/DocFlows/FlowPhp.jsx';
+import phpCapture from '../../../../assets/examples/php-inspectr.png';
 
 <FlowBase client:only="react" />
 
@@ -116,6 +118,9 @@ With Inspectr in place you can:
 * Inspect and replay requests without editing PHP code
 * Capture failing API payloads for easy debugging
 * Expose the PHP app publicly in a single command
+
+
+<Image src={phpCapture} alt="Inspectr showing a captured PHP API response" />
 
 ---
 

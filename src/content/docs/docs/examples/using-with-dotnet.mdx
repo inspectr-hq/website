@@ -3,6 +3,8 @@ title: Using Inspectr with .NET
 description: Forward API traffic to an ASP.NET backend using Inspectr
 ---
 
+import { Image } from 'astro:assets';
+import dotnetProxyCapture from '../../../../assets/guides/dotnet-inspectr-proxy.png';
 import { FlowBase, FlowIngress } from '../../../../components/DocFlows/FlowNet.jsx';
 
 <FlowBase client:only="react" />
@@ -50,6 +52,8 @@ Now, any requests made to `http://localhost:8080` will be:
 * Logged in the terminal
 * Captured in the Inspectr App UI ([http://localhost:4004](http://localhost:4004))
 * Forwarded to your .NET API
+
+<Image src={dotnetProxyCapture} alt="Inspectr capturing a .NET weatherforecast API response" />
 
 ### Example request:
 
