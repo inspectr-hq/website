@@ -7,6 +7,7 @@ description: Publicly expose your local Ollama service
 
 import { Image } from 'astro:assets';
 import ollamaReq from '../../../../assets/guides/ollama_inspectr_request.png';
+import ollamaResponse from '../../../../assets/guides/ollama_inspectr_response.png';
 
 import { FlowIngress } from '../../../../components/DocFlows/FlowOllama.jsx';
 
@@ -80,7 +81,11 @@ curl https://ollama-demo.in-spectr.dev/api/generate \
 ```
 
 
-<Image src={ollamaReq} alt="Ollama Request" />
+<Image src={ollamaReq} alt="Ollama request in Inspectr" />
+
+Inspectr also captures the model response and generation metadata:
+
+<Image src={ollamaResponse} alt="Ollama generation response in Inspectr" />
 
 ---
 

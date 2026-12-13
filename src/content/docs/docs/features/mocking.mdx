@@ -8,8 +8,9 @@ import RelatedLink from '../../../../components/RelatedLink.jsx';
 import { Image } from 'astro:assets';
 import stoplightPrism from '../../../../assets/docs/stoplight-prism.png';
 import FlowLocalMock from '../../../../components/DocFlows/FlowLocalMock.jsx';
-import launchWebsite from '../../../../assets/guides/mock-launch-compact.png';
+import launchWebsite from '../../../../assets/guides/mock-launch.png';
 import launchInspectr from '../../../../assets/guides/mock-launch-inspectr.png';
+import launchInspectrDark from '../../../../assets/guides/mock-launch-inspectr-dark.png';
 
 <FlowLocalMock client:only="react" />
 
@@ -69,6 +70,10 @@ Replace the `openapi` parameter with the URL of your own OpenAPI file. Inspectr 
 <Image src={launchWebsite} alt="Launch OpenAPI mock" />
 
 <Image src={launchInspectr} alt="Inspectr Launch OpenAPI mock" />
+
+In dark theme, the mock configuration appears in the same workspace:
+
+<Image src={launchInspectrDark} alt="Inspectr mock configuration dialog in dark theme" />
 
 You can easily mock the typical OpenAPI example APIs, by clicking the launch link:
 
