@@ -4,6 +4,7 @@ import Layout from '../layouts/Layout.astro';
 import Navigation from '../components/Site/Navigation';
 import Hero from '../components/Site/Hero';
 import Features from '../components/SectionFeatures';
+import AgentDebugging from '../components/SectionAgentDebugging.astro';
 import GettingStarted from '../components/SectionGettingStarted';
 import TechStacks from '../components/SectionTechStacks';
 import UseCases from '../components/SectionUseCases';
@@ -31,6 +32,7 @@ const useCases = Object.values(useCaseModules)
   <Navigation client:load />
   <Hero client:load />
   <Features />
+  <AgentDebugging />
   <GettingStarted client:load />
   <TechStacks />
   <UseCases />
