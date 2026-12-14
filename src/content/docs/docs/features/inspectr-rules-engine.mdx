@@ -21,7 +21,7 @@ import statsCompare from '../../../../assets/features/rules/tag-statistics-compa
   Use Inspectr’s new **Rules Engine** to classify, enrich, and analyze API requests and webhook events with zero code changes.
 </Aside>
 
-<Image src={ruleOverview} alt="Rules Overview" />
+<Image src={ruleOverview} alt="Rules Overview" class="docs-app-screenshot" />
 
 ## Why Rules?
 
@@ -49,7 +49,7 @@ This turns raw traffic into labeled datasets you can slice, measure, and improve
 
 ## What can you configure
 
-<Image src={ruleForm} alt="Rules Form" />
+<Image src={ruleForm} alt="Rules Form" class="docs-app-screenshot" />
 
 A Rule has three parts:
 
@@ -76,7 +76,7 @@ You can create rules three ways in the UI:
 
 ### 1. Create from scratch
 
-<Image src={ruleCreate} alt="Rules Create" />
+<Image src={ruleCreate} alt="Rules Create" class="docs-app-screenshot" />
 
 1. Go to **Rules → Add rule**.
 
@@ -102,7 +102,7 @@ This produces tags that will appear on each matching operation.
 
 ### 2. Start from a template
 
-<Image src={ruleTemplates} alt="Rules Templates" />
+<Image src={ruleTemplates} alt="Rules Templates" class="docs-app-screenshot" />
 
 1. **Rules → Start from template**.
 
@@ -120,7 +120,7 @@ Templates are the fastest way to bootstrap standard monitoring and MCP visibilit
 
 ### 3. Import a rule (YAML)
 
-<Image src={ruleImport} alt="Rules Import" />
+<Image src={ruleImport} alt="Rules Import" class="docs-app-screenshot" />
 
 1. **Rules → Import rule**.
 
@@ -138,25 +138,25 @@ Once rules are active, and you use the "tag" actions:
 
 ### Request Details
 
-<Image src={opsDetails} alt="Operation details" />
+<Image src={opsDetails} alt="Operation details" class="docs-app-screenshot" />
 
 - Matching requests show your tags directly on the **Request Details** page (example: `GIT: <branch>`, `HTTP: performance monitoring`, `TESTRUN: 123`, `VERSION: 1.0.0`).
 
 ### Filter Operation History by Tags
 
-<Image src={opsHistoryFilter} alt="Operations Filter" />
+<Image src={opsHistoryFilter} alt="Operations Filter" class="docs-app-screenshot" />
 
 - In **Request History**, open **Filter & Sort**, add one or more tags to narrow the list (e.g., `VERSION: 1.0.0`, `alert.internal_server_error`, or your MCP tags).
 
 ### Filter Statistics by Tags
 
-<Image src={statsFilter} alt="Statistics Filter" />
+<Image src={statsFilter} alt="Statistics Filter" class="docs-app-screenshot" />
 
 - In **Statistics → Overview**, select a tag to scope the dashboard (Total Requests, Avg Response Time, Success/Error rate, volume by status buckets, time series).
 
 ### Compare Two Tag Statistics
 
-<Image src={statsCompare} alt="Statistics Compare" />
+<Image src={statsCompare} alt="Statistics Compare" class="docs-app-screenshot" />
 
 - In **Statistics → Compare**, pick two tags (e.g., `endpoint.api_versions` vs `ERROR: 405`) and Inspectr will chart both cohorts side-by-side over the selected time range.
 

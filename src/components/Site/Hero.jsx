@@ -107,10 +107,10 @@ export default function Hero() {
               height={1503}
             />
             <img
-              src="/screens/inspectr-app-v150.png"
-              alt="Inspectr App showing Request History and a JSON response"
-              width={2500}
-              height={1400}
+              src="/screens/inspectr-app-1440x720.png"
+              alt="Inspectr Request History showing connected API traffic and a JSON response"
+              width={1440}
+              height={720}
               fetchPriority="high"
             />
           </picture>

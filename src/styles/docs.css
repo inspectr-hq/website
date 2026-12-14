@@ -78,3 +78,16 @@
     line-height: 20px;
   }
 }
+
+/* New Inspectr UI screenshots opt in to this frame with a class. */
+@layer components {
+  .sl-markdown-content img.docs-app-screenshot {
+    border: 1px solid var(--sl-color-gray-5, #d6dbe4);
+    border-radius: 0.5rem;
+    box-shadow: 0 1px 3px rgb(15 23 42 / 10%);
+  }
+
+  :root[data-theme='dark'] .sl-markdown-content img.docs-app-screenshot {
+    box-shadow: 0 1px 3px rgb(0 0 0 / 30%);
+  }
+}

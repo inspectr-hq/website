@@ -23,7 +23,7 @@ import RelatedLink from '../../../../components/RelatedLink.jsx';
 
 Inspectr introduces first-class **Model Context Protocol (MCP) insights**. MCP requests are auto-detected, categorized, and enriched so you can see which tools, resources, and prompts are being exercised—and how many tokens each call costs.
 
-<Image src={mcpInfoPrimary} alt="Inspectr showing MCP request details and MCP tags" />
+<Image src={mcpInfoPrimary} alt="Inspectr showing MCP request details and MCP tags" class="docs-app-screenshot" />
 
 ## What you get
 
@@ -36,7 +36,7 @@ Inspectr introduces first-class **Model Context Protocol (MCP) insights**. MCP r
 
 ## MCP details per operation
 
-<Image src={mcpInfoDetails} alt="Inspectr rendering MCP tools list response with MCP tags" />
+<Image src={mcpInfoDetails} alt="Inspectr rendering MCP tools list response with MCP tags" class="docs-app-screenshot" />
 
 The details panel shows MCP information for each operation:
 - **Classification info**:
@@ -51,7 +51,7 @@ The details panel shows MCP information for each operation:
   - The content response (referenced in the MCP spec as the `content` field)
   - The raw response body, containing both structured and content items.
 
-<Image src={mcpContent} alt="Inspectr MCP response with the Content items tab selected" />
+<Image src={mcpContent} alt="Inspectr MCP response with the Content items tab selected" class="docs-app-screenshot" />
 
 ## Trace View - Usage insights and token estimates
 
@@ -62,11 +62,11 @@ Inspectr aggregates MCP activity per session so you can get insights:
 - How many **tokens** are burned by MCP traffic over a window?
 - How often do MCP calls error (HTTP or JSON-RPC)?
 
-<Image src={mcpTokens} alt="Inspectr showing MCP token totals and breakdown" />
+<Image src={mcpTokens} alt="Inspectr showing MCP token totals and breakdown" class="docs-app-screenshot" />
 
 Per operation, you can see all the details, like mentioned above.
 
-<Image src={mcpTracingToolList} alt="MCP tracing tool list" />
+<Image src={mcpTracingToolList} alt="MCP tracing tool list" class="docs-app-screenshot" />
 
 ## How classification works
 
@@ -77,7 +77,7 @@ Per operation, you can see all the details, like mentioned above.
   - `prompts/get` / `prompts/call` → `params.name`
 - Unknown/other MCP methods still attach protocol and token counts, defaulting category to `system`.
 
-<Image src={mcpTrace} alt="Inspectr tracing view showing MCP method classification" />
+<Image src={mcpTrace} alt="Inspectr tracing view showing MCP method classification" class="docs-app-screenshot" />
 
 ## See MCP in action with LLMs
 
