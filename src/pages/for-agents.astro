@@ -1,0 +1,403 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navigation from '../components/Site/Navigation';
+import Footer from '../components/Site/Footer';
+import CopyButton from '../components/CopyButton.jsx';
+import AgentCaptureDemo from '../components/AgentCaptureDemo.astro';
+import ArrowRight from '../assets/icons/icon_arrow_right.svg';
+import TraceIcon from '../assets/icons/chart-gantt.svg';
+import WebhookIcon from '../assets/icons/icon_webhook.svg';
+import CompareIcon from '../assets/icons/right-left-arrows.svg';
+import PerformanceIcon from '../assets/icons/icon_zap.svg';
+import UsageIcon from '../assets/icons/chart-pie.svg';
+import BookIcon from '../assets/icons/icon_book.svg';
+
+const localMcpUrl = 'http://localhost:4004/mcp';
+const startCommand = 'npx @inspectr/inspectr';
+const backendArgument = '--backend=http://localhost:3000';
+const firstRequestPrompt = 'Use Inspectr to find the latest captured request. Show its method, path, status, and response time.';
+const testPrompt = 'Summarize the API requests, webhook deliveries, and MCP calls in my latest test run. Flag slow responses and failures.';
+
+const useCases = [
+  {
+    icon: PerformanceIcon,
+    title: 'Measure API performance',
+    description: 'Use recorded request timings to compare response-time percentiles across two runs of the same test. Ask the agent to flag the slowest requests.',
+    prompt: 'Compare p95 latency before and after the cache change. Include request counts for both runs.',
+    href: '/docs/features/inspectr-statistics/',
+    link: 'API statistics',
+  },
+  {
+    icon: WebhookIcon,
+    title: 'Inspect webhook deliveries',
+    description: 'Review captured event payloads, compare repeat deliveries, and see how your handler responded to each one.',
+    prompt: 'Do the last two inventory webhook deliveries share an event ID? Compare their payloads and handler responses.',
+    href: '/docs/guides/webhook-debugging/',
+    link: 'Webhook capture and replay',
+  },
+  {
+    icon: TraceIcon,
+    title: 'Review MCP tool behavior',
+    description: 'Capture calls to your MCP server and review the tools called, their inputs and outputs, response times, and token estimates.',
+    prompt: 'Show the tool-call order for this session and flag the slowest call and the largest response.',
+    href: '/mcp-insights/',
+    link: 'MCP Insights',
+  },
+  {
+    icon: UsageIcon,
+    title: 'Understand API usage',
+    description: 'Turn captured request counts and status codes into a summary of which endpoints were used and how often they failed.',
+    prompt: 'Which endpoints saw the most traffic in yesterday’s capture? Include request counts and error rates.',
+    href: '/docs/features/inspectr-mcp-server/#reporting',
+    link: 'Traffic reporting',
+  },
+  {
+    icon: CompareIcon,
+    title: 'Validate behavior before shipping',
+    description: 'Capture the same webhook handler test or MCP scenario on both builds. Ask the agent what changed in the responses or tool calls.',
+    prompt: 'Compare the two MCP test traces. Did the tools, arguments, or results change?',
+    href: '/docs/features/inspectr-tracing-insights/',
+    link: 'Request traces',
+  },
+  {
+    icon: BookIcon,
+    title: 'Build docs and test cases',
+    description: 'Export captured API requests as OpenAPI or Postman, or give your agent a webhook payload to use as a fixture for handler tests.',
+    prompt: 'Draft a test fixture from a captured inventory webhook and suggest assertions for the handler’s response.',
+    href: '/use-cases/level-5-build-docs/',
+    link: 'Docs and collections from traffic',
+  },
+];
+
+const clients = [
+  {
+    name: 'Claude Code',
+    instructions: 'From the project where you use Claude Code, add Inspectr as an HTTP MCP server.',
+    snippet: `claude mcp add --transport http inspectr ${localMcpUrl}`,
+    next: 'Run /mcp inside Claude Code and check that Inspectr is connected.',
+    docs: 'https://code.claude.com/docs/en/mcp',
+  },
+  {
+    name: 'OpenAI Codex',
+    instructions: 'Add Inspectr with the Codex CLI. The CLI and IDE extension share this configuration.',
+    snippet: `codex mcp add inspectr --url ${localMcpUrl}`,
+    next: 'Run codex mcp list to verify the entry, then start a Codex session.',
+    docs: 'https://learn.chatgpt.com/docs/extend/mcp?surface=cli',
+  },
+  {
+    name: 'ChatGPT',
+    instructions: 'In Inspectr’s MCP Server settings, enable exposure for a development session with test traffic. Copy the public HTTPS MCP URL shown in Inspectr.',
+    next: 'On ChatGPT web, open Plugins, select the plus button, then choose Add custom MCP server. Name it Inspectr, paste the full URL including /mcp, and match the authentication setting to your endpoint. Select Create as a plugin, then install and select Inspectr in a new chat. Custom MCP access depends on your account and workspace settings.',
+    docs: 'https://developers.openai.com/plugins/deploy/connect-chatgpt',
+  },
+  {
+    name: 'Zed',
+    instructions: 'Open your Zed settings.json and merge this entry into context_servers.',
+    snippet: JSON.stringify({ context_servers: { inspectr: { url: localMcpUrl } } }, null, 2),
+    next: 'Check that Inspectr is running under Settings → AI → MCP Servers, then try it in the Agent Panel.',
+    docs: 'https://zed.dev/docs/ai/mcp',
+  },
+  {
+    name: 'VS Code with GitHub Copilot',
+    instructions: 'Open the Command Palette, run MCP: Add Server, choose HTTP, and paste the Inspectr MCP URL. Use inspectr as the server ID and choose where to save it.',
+    snippet: localMcpUrl,
+    next: 'Open Copilot Chat in Agent mode and enable the Inspectr server in the tools picker.',
+    docs: 'https://code.visualstudio.com/docs/agent-customization/mcp-servers',
+  },
+  {
+    name: 'Goose',
+    instructions: 'Start a Goose CLI session with Inspectr as a Streamable HTTP extension.',
+    snippet: `goose session --with-streamable-http-extension ${localMcpUrl}`,
+    next: 'To save it for future sessions, run goose configure, choose Add Extension, then select Remote Extension (Streamable HTTP) and enter the same URL.',
+    docs: 'https://goose-docs.ai/docs/getting-started/using-extensions/',
+  },
+  {
+    name: 'OpenCode',
+    instructions: 'From your project directory, add Inspectr as a Streamable HTTP server.',
+    snippet: `opencode mcp add inspectr --url ${localMcpUrl}`,
+    next: 'Check the connection with opencode mcp list or open /mcps inside OpenCode.',
+    docs: 'https://opencode.ai/docs/mcp-servers/',
+  },
+  {
+    name: 'Amp',
+    instructions: 'From the local Amp CLI, add the Inspectr endpoint to your MCP configuration.',
+    snippet: `amp mcp add inspectr ${localMcpUrl}`,
+    next: 'Start Amp on the machine running Inspectr and try the example prompt below.',
+    docs: 'https://ampcode.com/docs/customize/mcp',
+  },
+];
+
+const title = 'API, Webhook & MCP Traffic for AI Agents | Inspectr';
+const description = 'Give your AI agent access to API requests, webhook deliveries, and MCP tool calls. Compare latency, inspect event payloads, and trace tool behavior with Inspectr.';
+---
+
+<Layout title={title} description={description}>
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-brand-primary focus:px-4 focus:py-3 focus:text-brand-dark">
+    Skip to content
+  </a>
+  <div class="page-navigation"><Navigation client:load /></div>
+  <main id="main-content" class="agent-page" tabindex="-1">
+    <section class="border-b border-white/10 pb-16 pt-24 sm:pb-20 sm:pt-36" aria-labelledby="page-title">
+      <div class="page-width grid items-center gap-8 sm:gap-12 lg:grid-cols-[5fr_6fr] lg:gap-14">
+        <div>
+          <p class="mb-4 text-sm font-semibold text-brand-primary sm:mb-5">Inspectr for agents</p>
+          <h1 id="page-title" class="max-w-[15ch] text-[clamp(2.5rem,5vw,4.25rem)] leading-[1.03] font-bold tracking-[-0.045em]">
+            Give your agent <span class="block text-brand-primary">real traffic</span>
+          </h1>
+          <p class="mt-6 max-w-[43ch] text-base leading-relaxed text-gray-300 sm:text-lg">
+            Give your agent access to captured <strong class="font-semibold text-white">API requests, webhook deliveries, and MCP tool calls</strong>. Compare endpoint latency, inspect incoming events, and see what your MCP tools actually returned.
+          </p>
+          <div class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+            <a href="#connect" class="primary-link">
+              Connect your agent <ArrowRight aria-hidden="true" class="size-4 shrink-0" />
+            </a>
+            <a href="#how-it-works" class="text-link inline-flex min-h-11 items-center">See how it works</a>
+          </div>
+        </div>
+        <AgentCaptureDemo />
+      </div>
+    </section>
+
+    <section class="why-section py-14 sm:py-18" aria-labelledby="why-title">
+      <div class="page-width grid items-start gap-5 md:grid-cols-[5fr_6fr] md:gap-14">
+        <h2 id="why-title" class="section-title max-w-[20ch] text-balance">
+          Give your agent a record of what happened
+        </h2>
+        <p class="max-w-2xl text-base leading-relaxed text-gray-300 sm:text-lg">
+          Inspectr records the payloads, responses, and timings of traffic through its proxy. Your agent can query that same history through Inspectr’s MCP server, whether it’s investigating a slow endpoint, comparing webhook deliveries, or following a session’s tool calls.
+        </p>
+      </div>
+    </section>
+
+    <section id="use-cases" class="scroll-mt-16 border-y border-white/10 bg-brand-dark py-14 sm:py-20" aria-labelledby="capabilities-title">
+      <div class="page-width">
+        <h2 id="capabilities-title" class="section-title max-w-[23ch] text-balance">What agents can do with captured traffic</h2>
+        <div class="mt-8 grid gap-4 sm:grid-cols-2 sm:gap-6 md:mt-10 lg:grid-cols-3">
+          {useCases.map(({ icon: Icon, title, description, prompt, href, link }) => (
+            <article class="flex min-w-0 flex-col rounded-lg border border-gray-800 bg-black/30 p-5 sm:p-6">
+              <span class="mb-4 grid size-10 place-items-center rounded-lg bg-brand-primary/10 text-brand-primary">
+                <Icon aria-hidden="true" class="size-5" />
+              </span>
+              <h3 class="text-xl font-semibold">{title}</h3>
+              <p class="mt-2 text-sm leading-relaxed text-gray-300 sm:text-base">{description}</p>
+              <div class="mt-auto pt-4">
+                <blockquote class="rounded-e-md border-s-2 border-brand-primary/30 bg-black/25 px-3 py-2.5 text-sm leading-relaxed text-gray-200">“{prompt}”</blockquote>
+                <a href={href} class="text-link mt-1 inline-flex min-h-11 items-center gap-2 text-sm">
+                  {link} <ArrowRight aria-hidden="true" class="size-3.5 shrink-0" />
+                </a>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="scroll-mt-16 py-14 sm:py-20" aria-labelledby="steps-title">
+      <div class="page-width">
+        <h2 id="steps-title" class="section-title max-w-[24ch] text-balance">From captured traffic to your first answer</h2>
+        <ol role="list" class="steps mt-8 divide-y divide-white/10 rounded-2xl border border-white/10 sm:mt-10">
+          <li class="step">
+            <span class="step-number" aria-hidden="true">01</span>
+            <div class="step-copy">
+              <h3>Capture traffic</h3>
+              <p>Start Inspectr in front of your local service on port 3000. Use <code>http://localhost:8080</code> as the proxy for your API or HTTP MCP server. Keep the original request path when you send traffic through it.</p>
+              <a href="/docs/guides/webhook-debugging/" class="text-link inline-flex min-h-11 items-center gap-2 text-sm">
+                Receive webhooks through an Inspectr tunnel <ArrowRight aria-hidden="true" class="size-3.5 shrink-0" />
+              </a>
+            </div>
+            <div class="step-panel">
+              <div class="step-panel-header">
+                <span>Terminal</span>
+                <CopyButton textToCopy={`${startCommand} ${backendArgument}`} client:idle />
+              </div>
+              <pre><code>{startCommand}{' '}<span class="inline-block max-w-full">{backendArgument}</span></code></pre>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-number" aria-hidden="true">02</span>
+            <div class="step-copy">
+              <h3>Connect your agent</h3>
+              <p>Connect your agent to Inspectr’s MCP server so it can query your captures. Use the local endpoint or the HTTPS URL from Inspectr’s MCP Server settings for a remote client.</p>
+              <a href="#connect" class="text-link inline-flex min-h-11 items-center gap-2 text-sm">
+                Find your client’s setup <ArrowRight aria-hidden="true" class="size-3.5 shrink-0" />
+              </a>
+            </div>
+            <div class="step-panel">
+              <div class="step-panel-header">
+                <span>Local MCP endpoint</span>
+                <CopyButton textToCopy={localMcpUrl} client:idle />
+              </div>
+              <pre><code>{localMcpUrl}</code></pre>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-number" aria-hidden="true">03</span>
+            <div class="step-copy">
+              <h3>Ask about the capture</h3>
+              <p>Start with a single request. Once the agent can read it, try a wider time window or compare two tagged test runs.</p>
+              <a href="#use-cases" class="text-link inline-flex min-h-11 items-center gap-2 text-sm">
+                Explore more prompts <ArrowRight aria-hidden="true" class="size-3.5 shrink-0" />
+              </a>
+            </div>
+            <div class="step-panel">
+              <div class="step-panel-header">
+                <span>First prompt</span>
+                <CopyButton textToCopy={firstRequestPrompt} client:idle />
+              </div>
+              <p class="p-3 text-sm leading-relaxed text-gray-100 sm:px-4">{firstRequestPrompt}</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="connect" class="setup-section scroll-mt-16 border-t border-white/10 py-14 sm:py-20" aria-labelledby="connect-title">
+      <div class="page-width grid gap-8 lg:grid-cols-[4fr_6fr] lg:gap-16">
+        <div>
+          <h2 id="connect-title" class="section-title">Connect your agent</h2>
+          <p class="mt-4 max-w-md leading-relaxed text-gray-300">
+            Run Inspectr and open <strong class="text-white">Settings → MCP Server</strong> in the app to confirm your connection URL.
+          </p>
+          <dl class="mt-6 space-y-4">
+            <div>
+              <dt class="text-sm font-semibold text-white">On the same machine</dt>
+              <dd class="code-panel mt-2 max-w-md">
+                <pre><code>{localMcpUrl}</code></pre>
+                <CopyButton textToCopy={localMcpUrl} client:idle />
+              </dd>
+            </div>
+            <div>
+              <dt class="text-sm font-semibold text-white">On another machine or in the cloud</dt>
+              <dd class="mt-1 text-sm leading-relaxed text-gray-300">Enable MCP exposure in Inspectr and use the public HTTPS URL shown there.</dd>
+            </div>
+          </dl>
+          <a href="/docs/features/inspectr-mcp-server/" class="text-link mt-1 inline-flex min-h-11 items-center text-sm">Inspectr MCP server reference</a>
+        </div>
+
+        <div class="min-w-0">
+          <div role="group" aria-label="MCP client setups" class="divide-y divide-white/10 border-y border-white/15">
+            {clients.map((client, index) => (
+              <details open={index === 0} class="group open:bg-white/[0.035]">
+                <summary class="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 px-3 py-3 text-base font-semibold transition-colors hover:bg-white/5 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand-primary sm:px-5">
+                  {client.name}
+                  <span class="relative size-4 shrink-0 text-brand-primary" aria-hidden="true">
+                    <span class="absolute inset-x-0 top-1/2 h-px bg-current"></span>
+                    <span class="absolute inset-y-0 left-1/2 w-px bg-current group-open:hidden"></span>
+                  </span>
+                </summary>
+                <div class="space-y-3 px-3 pb-4 text-sm leading-relaxed text-gray-300 sm:px-5 sm:pb-5">
+                  <p>{client.instructions}</p>
+                  {client.snippet && (
+                    <div class="code-panel">
+                      <pre><code>{client.snippet}</code></pre>
+                      <CopyButton textToCopy={client.snippet} client:idle />
+                    </div>
+                  )}
+                  <p>{client.next}</p>
+                  <a href={client.docs} class="text-link inline-flex min-h-11 items-center">{client.name} MCP setup reference</a>
+                </div>
+              </details>
+            ))}
+          </div>
+          <div class="mt-8">
+            <h3 class="font-semibold">Try it on a captured request</h3>
+            <div class="code-panel mt-3">
+              <p class="p-3 text-sm leading-relaxed text-gray-200">{testPrompt}</p>
+              <CopyButton textToCopy={testPrompt} client:idle />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Layout>
+
+<style>
+  @reference '../styles/site.css';
+
+  .page-navigation :global(nav) {
+    background-color: #061316;
+  }
+
+  .agent-page {
+    --agent-surface: #07181c;
+    --agent-surface-raised: #0c2125;
+    background: var(--agent-surface);
+  }
+
+  .page-width {
+    @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-title {
+    @apply text-3xl leading-tight font-bold tracking-tight sm:text-4xl xl:text-5xl;
+  }
+
+  .why-section,
+  .setup-section {
+    background: var(--agent-surface-raised);
+  }
+
+  .primary-link {
+    @apply inline-flex min-h-12 items-center gap-2 rounded-lg bg-brand-primary px-5 py-2 text-sm font-semibold text-brand-dark transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-primary;
+  }
+
+  .text-link {
+    @apply rounded-sm font-medium text-brand-primary underline underline-offset-4 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-primary;
+  }
+
+  .steps {
+    background: var(--agent-surface-raised);
+  }
+
+  .step {
+    @apply grid grid-cols-[2rem_minmax(0,1fr)] items-start gap-x-3 gap-y-4 p-4 sm:gap-x-5 sm:p-6 md:grid-cols-[2.25rem_minmax(0,5fr)_minmax(0,6fr)] md:gap-x-6 lg:gap-x-8 lg:px-8;
+  }
+
+  .step-number {
+    @apply inline-flex size-8 items-center justify-center rounded-md border border-white/15 font-mono text-xs font-medium text-brand-primary md:size-9;
+  }
+
+  .step-copy h3 {
+    @apply text-lg font-semibold text-white;
+  }
+
+  .step-copy p {
+    @apply mt-1.5 max-w-[50ch] text-sm leading-relaxed text-gray-300 sm:text-base;
+  }
+
+  .step-copy code {
+    @apply wrap-anywhere text-[0.875em] text-gray-100;
+  }
+
+  .step-panel {
+    @apply col-span-full min-w-0 overflow-hidden rounded-lg border border-white/10 bg-black/35 sm:col-start-2 md:col-span-1 md:col-start-3;
+  }
+
+  .step-panel-header {
+    @apply flex items-center justify-between gap-2 border-b border-white/10 ps-3 text-xs font-medium text-gray-300 sm:ps-4;
+  }
+
+  .code-panel {
+    @apply flex items-start justify-between gap-2 rounded-lg border border-white/10 bg-black/35;
+  }
+
+  .code-panel pre,
+  .step-panel pre {
+    @apply min-w-0 whitespace-pre-wrap wrap-anywhere p-3 text-xs leading-relaxed text-gray-100 sm:text-sm;
+  }
+
+  .step-panel pre {
+    @apply sm:px-4;
+  }
+
+  .code-panel :global(button),
+  .step-panel :global(button) {
+    @apply min-h-11 rounded px-1 text-gray-300 hover:text-white focus-visible:outline-2 focus-visible:outline-brand-primary;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+</style>

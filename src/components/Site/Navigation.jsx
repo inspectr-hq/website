@@ -24,10 +24,10 @@ export default function Navigation() {
               Features
             </a>
             <a
-              href="/#solutions"
+              href="/for-agents/"
               className="text-gray-300 hover:text-brand-primary transition-colors"
             >
-              Solutions
+              AI Agents
             </a>
             <a
               href="/use-cases/"
@@ -86,10 +86,10 @@ export default function Navigation() {
               Features
             </a>
             <a
-              href="/#solutions"
+              href="/for-agents/"
               className="block text-gray-300 hover:text-brand-primary transition-colors"
             >
-              Solutions
+              AI Agents
             </a>
             <a
               href="/use-cases/"

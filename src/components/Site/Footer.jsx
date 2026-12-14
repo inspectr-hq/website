@@ -73,6 +73,11 @@ export default function Footer() {
                 </a>
               </li>
               <li>
+                <a href="/for-agents/" className="hover:text-brand-primary">
+                  Inspectr for Agents
+                </a>
+              </li>
+              <li>
                 <a href="/#solutions" className="hover:text-brand-primary">
                   Solutions
                 </a>
