@@ -295,6 +295,19 @@ const description = 'Give your AI agent access to API requests, webhook deliveri
                   )}
                   <p>{client.next}</p>
                   <a href={client.docs} class="text-link inline-flex min-h-11 items-center">{client.name} MCP setup reference</a>
+                  <!--{client.pluginInstall && (-->
+                  <!--  <div class="space-y-3 border-t border-white/10 pt-4">-->
+                  <!--    <h3 class="font-semibold text-white">Install the local Inspectr plugin</h3>-->
+                  <!--    <p>-->
+                  <!--      The plugin bundles the Inspectr MCP connection with a skill for analyzing API requests, webhook deliveries, and MCP tool calls. Run these commands from an <a href="https://github.com/inspectr-hq/website" class="text-link">Inspectr website checkout</a> that includes <code>integrations/codex</code>, with Inspectr running on the same machine.-->
+                  <!--    </p>-->
+                  <!--    <div class="code-panel">-->
+                  <!--      <pre><code>{client.pluginInstall}</code></pre>-->
+                  <!--      <CopyButton textToCopy={client.pluginInstall} client:idle />-->
+                  <!--    </div>-->
+                  <!--    <a href="https://developers.openai.com/plugins/concepts/plugins" class="text-link inline-flex min-h-11 items-center">OpenAI plugin architecture</a>-->
+                  <!--  </div>-->
+                  <!--)}-->
                 </div>
               </details>
             ))}

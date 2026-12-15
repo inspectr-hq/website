@@ -1,0 +1,26 @@
+{
+  "name": "inspectr",
+  "version": "0.1.0",
+  "description": "Analyze captured API requests, webhook deliveries, and MCP sessions with Inspectr.",
+  "homepage": "https://inspectr.dev/",
+  "keywords": ["api-traffic", "webhooks", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Inspectr",
+    "shortDescription": "Query your captured API, webhook, and MCP traffic.",
+    "longDescription": "Connect Codex to Inspectr running on your machine. Compare API performance across captures, inspect webhook payloads and handler responses, and follow MCP tool calls and results.",
+    "developerName": "Inspectr",
+    "category": "Productivity",
+    "capabilities": ["Interactive"],
+    "websiteURL": "https://inspectr.dev/",
+    "privacyPolicyURL": "https://inspectr.dev/privacy-policy/",
+    "termsOfServiceURL": "https://inspectr.dev/terms/",
+    "defaultPrompt": [
+      "Show the slowest requests in my latest API capture.",
+      "Compare the last two deliveries to my webhook handler.",
+      "List the tool calls and outcomes in my latest MCP session."
+    ],
+    "brandColor": "#00E5FF"
+  }
+}

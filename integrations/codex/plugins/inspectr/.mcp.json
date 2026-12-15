@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "inspectr": {
+      "url": "http://localhost:4004/mcp"
+    }
+  }
+}
