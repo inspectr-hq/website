@@ -27,7 +27,7 @@ import ArrowRight from '../assets/icons/icon_arrow_right.svg';
           </div>
         </div>
 
-        <div class="flow-connector" aria-hidden="true">
+        <div class="flow-connector flow-connector-client-inspectr" aria-hidden="true">
           <span class="request-arrow"></span>
           <span class="response-arrow"></span>
         </div>
@@ -44,7 +44,7 @@ import ArrowRight from '../assets/icons/icon_arrow_right.svg';
           </div>
         </div>
 
-        <div class="flow-connector" aria-hidden="true">
+        <div class="flow-connector flow-connector-inspectr-service" aria-hidden="true">
           <span class="request-arrow"></span>
           <span class="response-arrow"></span>
         </div>
@@ -171,12 +171,24 @@ import ArrowRight from '../assets/icons/icon_arrow_right.svg';
 
   .request-arrow::before {
     left: 0;
-    animation: request-flow 2.8s ease-in-out infinite;
+    animation: request-flow 5.6s linear infinite;
   }
 
   .response-arrow::before {
     right: 0;
-    animation: response-flow 2.8s ease-in-out infinite;
+    animation: response-flow 5.6s linear infinite;
+  }
+
+  .flow-connector-inspectr-service .request-arrow::before {
+    animation-delay: 1.4s;
+  }
+
+  .flow-connector-inspectr-service .response-arrow::before {
+    animation-delay: 2.8s;
+  }
+
+  .flow-connector-client-inspectr .response-arrow::before {
+    animation-delay: 4.2s;
   }
 
   .request-arrow::after {
@@ -190,17 +202,17 @@ import ArrowRight from '../assets/icons/icon_arrow_right.svg';
   }
 
   @keyframes request-flow {
-    0%, 12% { left: 0; opacity: 0; }
-    22% { opacity: 1; }
-    78% { opacity: 1; }
-    88%, 100% { left: calc(100% - 4px); opacity: 0; }
+    0%, 3% { left: 0; opacity: 0; }
+    5% { opacity: 1; }
+    22% { left: calc(100% - 4px); opacity: 1; }
+    25%, 100% { left: calc(100% - 4px); opacity: 0; }
   }
 
   @keyframes response-flow {
-    0%, 12% { right: 0; opacity: 0; }
-    22% { opacity: 1; }
-    78% { opacity: 1; }
-    88%, 100% { right: calc(100% - 4px); opacity: 0; }
+    0%, 3% { right: 0; opacity: 0; }
+    5% { opacity: 1; }
+    22% { right: calc(100% - 4px); opacity: 1; }
+    25%, 100% { right: calc(100% - 4px); opacity: 0; }
   }
 
   @keyframes inspectr-pulse {
