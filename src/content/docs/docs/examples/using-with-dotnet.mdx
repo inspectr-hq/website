@@ -5,6 +5,7 @@ description: Forward API traffic to an ASP.NET backend using Inspectr
 
 import { Image } from 'astro:assets';
 import dotnetProxyCapture from '../../../../assets/guides/dotnet-inspectr-proxy.png';
+import dotnetDebugCapture from '../../../../assets/guides/dotnet-inspectr-debug.png';
 import { FlowBase, FlowIngress } from '../../../../components/DocFlows/FlowNet.jsx';
 
 <FlowBase client:only="react" />
@@ -93,6 +94,8 @@ Use the Inspectr App to:
 * Replay requests to test your endpoints
 * Catch malformed or unauthorized requests
 * Log activity during development or integration testing
+
+<Image src={dotnetDebugCapture} alt="Inspecting the .NET WeatherForecast response in Inspectr" class="docs-app-screenshot" />
 
 ---
 
