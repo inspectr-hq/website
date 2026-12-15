@@ -5,7 +5,7 @@ import { buildBaseFlow, buildIngressFlow } from '../Flow/FlowBuilder.jsx';
 import clientIcon from '../../assets/icons/browser.svg?react';
 import serviceIcon from '../../assets/icons/eventcatalog.svg?react';
 
-export function FlowBase() {
+export function FlowBase({ fitViewOptions }) {
   const { nodes, edges } = useMemo(
     () =>
       buildBaseFlow({
@@ -19,13 +19,14 @@ export function FlowBase() {
     <FlowVisualizer
       nodeData={nodes}
       edgeData={edges}
+      fitViewOptions={fitViewOptions}
       style={{ width: '100%', height: '210px' }}
     />
   );
 }
 
 
-export function FlowIngress() {
+export function FlowIngress({ fitViewOptions }) {
   const { nodes, edges } = useMemo(() => {
     const flow = buildIngressFlow({
       overrides: { 'group_public': { label: 'event-catalog.in-spectr.dev' },'group_local': { style: { height: 100 } }  },
@@ -44,6 +45,7 @@ export function FlowIngress() {
     <FlowVisualizer
       nodeData={nodes}
       edgeData={edges}
+      fitViewOptions={fitViewOptions}
       style={{ width: '100%', height: '120px' }}
     />
   );

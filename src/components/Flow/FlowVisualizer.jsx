@@ -36,7 +36,7 @@ const CustomNode = ({ data }) => (
 
 const nodeTypes = { custom: CustomNode, event: EventNode, proxy: ProxyNode, group:GroupNode };
 
-export default function FlowVisualizer({ nodeData, edgeData, style }) {
+export default function FlowVisualizer({ nodeData, edgeData, style, fitViewOptions: fitViewOptionsOverride }) {
   const [nodes, setNodes, onNodesChange] = useNodesState([]);
   const [edges, setEdges, onEdgesChange] = useEdgesState([]);
   const [isMobile, setIsMobile] = useState(false);
@@ -74,8 +74,9 @@ export default function FlowVisualizer({ nodeData, edgeData, style }) {
 
   const fitViewOptions = {
     padding: isMobile ? 0.2 : 0.2,
-    minZoom: isMobile ? 0.32 : 0.74,
-    maxZoom: 1.5
+    minZoom: isMobile ? 0.32 : 0.8,
+    maxZoom: 1.5,
+    ...fitViewOptionsOverride
   };
 
   useEffect(() => {
