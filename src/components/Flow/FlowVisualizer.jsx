@@ -74,7 +74,7 @@ export default function FlowVisualizer({ nodeData, edgeData, style }) {
 
   const fitViewOptions = {
     padding: isMobile ? 0.2 : 0.2,
-    minZoom: isMobile ? 0.32 : 0.8,
+    minZoom: isMobile ? 0.32 : 0.74,
     maxZoom: 1.5
   };
 
