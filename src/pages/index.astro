@@ -3,6 +3,7 @@ import Layout from '../layouts/Layout.astro';
 // import App from '../App.tsx';
 import Navigation from '../components/Site/Navigation';
 import Hero from '../components/Site/Hero';
+import HowItWorks from '../components/SectionHowItWorks.astro';
 import Features from '../components/SectionFeatures';
 import AgentDebugging from '../components/SectionAgentDebugging.astro';
 import GettingStarted from '../components/SectionGettingStarted';
@@ -36,6 +37,7 @@ const useCases = Object.values(useCaseModules)
   <GettingStarted client:load />
   <TechStacks />
   <UseCases />
+  <HowItWorks />
   <UseCaseLevels useCases={useCases} />
   <!--<PrivacyTrust />-->
   <Footer />
