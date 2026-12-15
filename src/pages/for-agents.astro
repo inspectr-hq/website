@@ -181,7 +181,13 @@ const description = 'Give your AI agent access to API requests, webhook deliveri
               <h3 class="text-xl font-semibold">{title}</h3>
               <p class="mt-2 text-sm leading-relaxed text-gray-300 sm:text-base">{description}</p>
               <div class="mt-auto pt-4">
-                <blockquote class="rounded-e-md border-s-2 border-brand-primary/30 bg-black/25 px-3 py-2.5 text-sm leading-relaxed text-gray-200">“{prompt}”</blockquote>
+                <div class="rounded-e-md border-s-2 border-brand-primary/30 bg-black/25 px-3 py-2.5">
+                  <div class="mb-1 flex items-center justify-between gap-3">
+                    <span class="text-xs font-medium text-gray-400">Example prompt</span>
+                    <CopyButton textToCopy={prompt} showLabel={false} client:idle />
+                  </div>
+                  <blockquote class="text-sm leading-relaxed text-gray-200">“{prompt}”</blockquote>
+                </div>
                 <a href={href} class="text-link mt-1 inline-flex min-h-11 items-center gap-2 text-sm">
                   {link} <ArrowRight aria-hidden="true" class="size-3.5 shrink-0" />
                 </a>
