@@ -3,7 +3,9 @@ title: Using Inspectr with Express
 description: Combine Inspectr with Express middleware
 ---
 
+import { Image } from 'astro:assets';
 import { FlowBase, FlowIngress } from '../../../../components/DocFlows/FlowNode.jsx';
+import expressCapture from '../../../../assets/examples/express-inspectr.png';
 
 <FlowBase client:only="react" />
 
@@ -46,6 +48,9 @@ Now, make requests to `http://localhost:8080/api/data`. Inspectr will:
 * Log the request in the terminal
 * Show it in the Inspectr App UI
 * Forward it to your Express app on port 3000
+
+
+<Image src={expressCapture} alt="Inspectr showing a captured Express API request and JSON response" class="docs-app-screenshot" />
 
 ---
 

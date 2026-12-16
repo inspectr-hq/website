@@ -3,7 +3,9 @@ title: Exposing an On-Premise REST API
 description: Use Inspectr to expose and debug an internal REST API
 ---
 
+import { Image } from 'astro:assets';
 import { FlowIngress } from '../../../../components/DocFlows/FlowOnprem.jsx';
+import onpremHealth from '../../../../assets/guides/onprem_inspectr_health_request.png';
 
 <FlowIngress client:only="react" />
 
@@ -80,6 +82,8 @@ curl https://internal-api.in-spectr.dev/health
 - Inspectr routes the request through the secure channel to your on-prem server
 - The response is returned seamlessly to the external client
 - You can view request/response details instantly in the local dashboard
+
+<Image src={onpremHealth} alt="On-prem API health check inspected in Inspectr" class="docs-app-screenshot" />
 
 It's just a regular HTTPS call, with Inspectr securely handling the relay behind the scenes.
 

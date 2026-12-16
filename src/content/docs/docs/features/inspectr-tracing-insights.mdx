@@ -23,7 +23,7 @@ Each trace groups related requests by their **correlation ID** and **trace ID**,
 
 Inspectr automatically correlates events as they flow through your local proxy, remote ingress, and backends — showing when, where, and how each call occurred.
 
-<img src="/features/tracing/tracing-navigation.gif" alt="Tracing Overview" />
+<img src="/features/tracing/tracing-navigation.gif" alt="Request details opening a trace, inspecting the MCP tools list, and returning to the request" />
 
 ---
 
@@ -32,7 +32,7 @@ Inspectr automatically correlates events as they flow through your local proxy, 
 ### Trace Timeline
 Inspectr displays every related request in a **nested timeline**:
 
-<Image src={tracingList} alt="Tracing Timeline" />
+<Image src={tracingList} alt="Tracing Timeline" class="docs-app-screenshot" />
 
 - Visualize the order and duration of each request
 - See parent-child spans for chained or recursive calls
@@ -148,13 +148,12 @@ By focusing on **flows instead of individual requests**, tracing turns raw traff
 
 ## Example
 
-<Image src={tracingDetails} alt="Tracing Overview" />
+<Image src={tracingDetails} alt="Tracing Overview" class="docs-app-screenshot" />
 
 In the example above:
-- The trace **`mcp-session-42`** shows two `POST /api/mcp/tools` requests
-- Both complete successfully (`200 OK`) with durations of `44 ms` and `9 ms`
-- Metadata reveals the proxy instance (`localhost:8080`) and full call path
-- Response body displays the echoed payload for quick debugging
+- The trace **`demo-trace-12345`** groups two `GET /api/cloudflare/trace` requests.
+- Both return `200 OK`. Their timeline bars show durations of `4 ms` and `7 ms`.
+- Select either step to inspect its properties, request, response, and metadata.
 
 ---
 

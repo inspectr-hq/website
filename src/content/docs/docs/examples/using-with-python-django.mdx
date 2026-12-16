@@ -3,7 +3,9 @@ title: Using Inspectr with Django
 description: Debug Django applications with Inspectr
 ---
 
+import { Image } from 'astro:assets';
 import { FlowBase, FlowIngress } from '../../../../components/DocFlows/FlowDjango.jsx';
+import djangoCapture from '../../../../assets/examples/django-inspectr.png';
 
 <FlowBase client:only="react" />
 
@@ -51,6 +53,9 @@ curl http://localhost:8080/
 
 Requests will be forwarded to Django and displayed in the Inspectr App UI at [http://localhost:4004](http://localhost:4004).
 
+
+<Image src={djangoCapture} alt="Inspectr showing a captured Django API response" class="docs-app-screenshot" />
+
 ---
 
 ## Optional: Expose Django Publicly
@@ -77,10 +82,3 @@ https://django-demo.in-spectr.dev
 
 Inspectr helps you debug Django applications by capturing requests, replaying them, and exposing your local server for external integrations.
 
----
-
-[//]: # (## 📚 Related Topics)
-[//]: # ()
-[//]: # (* [Quick Start →](/docs/getting-started/quick-start/))
-[//]: # (* [Exposing Publicly →](/docs/guides/exposing-publicly/))
-[//]: # (* [Webhook Debugging →](/docs/guides/webhook-debugging/))

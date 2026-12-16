@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import './Hero.css';
 
 import IconArrowRight from '../../assets/icons/icon_arrow_right.svg?react';
 import IconGithub from '../../assets/icons/icon_github.svg?react';
@@ -97,10 +98,23 @@ export default function Hero() {
             </a>
           </div>
         </div>
-        <div>
-          {/*<img src="/screens/inspectr-new.png" alt="Inspectr App" className="w-full" />*/}
-          <img src="/screens/inspectr-app-v150.png" alt="Inspectr App" className="w-full" />
-        </div>
+        <figure className="hero-product-shot">
+          <picture>
+            <source
+              media="(max-width: 767px)"
+              srcSet="/screens/inspectr-request-detail-light.png"
+              width={2022}
+              height={1503}
+            />
+            <img
+              src="/screens/inspectr-app-1440x720.png"
+              alt="Inspectr Request History showing connected API traffic and a JSON response"
+              width={1440}
+              height={720}
+              fetchPriority="high"
+            />
+          </picture>
+        </figure>
       </div>
     </div>
   );

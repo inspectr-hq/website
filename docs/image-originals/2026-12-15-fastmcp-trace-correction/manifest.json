@@ -1,0 +1,9 @@
+{
+  "reason": "Replace unrelated order fulfillment trace on the FastMCP MCP Insights page with its FastMCP weather trace.",
+  "source": "/Users/tim.haselaars/Sites/req-inspector/apps/inspectr-ui/docs/review/guide-example-captures/fast-mcp-trace.png",
+  "target": "/Users/tim.haselaars/Sites/req-inspector/website2/src/assets/guides/fastmcp/inspectr-tracing.png",
+  "backup": "/Users/tim.haselaars/Sites/req-inspector/website2/docs/image-originals/2026-12-15-fastmcp-trace-correction/inspectr-tracing.png",
+  "source_sha256": "49b5f6b98a43587cf3290a33beb183b63891c9298151c6c349f83a387df0e022",
+  "previous_target_sha256": "76880ab78c3a76455a8a29d5cf8cbd7e5bd821db09334cb9a3773c52e3dbafb8",
+  "updated_target_sha256": "49b5f6b98a43587cf3290a33beb183b63891c9298151c6c349f83a387df0e022"
+}

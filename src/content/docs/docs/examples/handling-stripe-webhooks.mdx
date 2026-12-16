@@ -8,6 +8,9 @@ import { Aside } from '@astrojs/starlight/components';
 import { Image } from 'astro:assets';
 import stripeStart from '../../../../assets/guides/stripe_add.png';
 import stripeDestination from '../../../../assets/guides/stripe_destination_inspectr.png';
+import stripeDestinationType from '../../../../assets/guides/stripe_destination_type.png';
+import stripeSelectEvents from '../../../../assets/guides/stripe_select_events.png';
+import stripeInspectrEvents from '../../../../assets/guides/stripe-inspectr-events.png';
 
 import FlowIngressStripe from '../../../../components/DocFlows/FlowIngressStripe.jsx';
 
@@ -56,8 +59,15 @@ This will:
 
 Login to your Stripe account, goto [Stripe Workbench](https://dashboard.stripe.com/test/workbench/webhooks) and start the wizard to create a webhook destination:
 
-<Image src={stripeStart} alt="Stripe Webhook Add" />
+<Image src={stripeStart} alt="Stripe Workbench add destination" />
 
+Select **Webhook endpoint** as the destination type:
+
+<Image src={stripeDestinationType} alt="Choose webhook endpoint as the Stripe destination type" width="600" />
+
+Choose the account and API version, then select which events Stripe should send:
+
+<Image src={stripeSelectEvents} alt="Select Stripe webhook events" width="600" />
 
 In the Stripe Dashboard or Stripe CLI, set your webhook endpoint to:
 
@@ -87,6 +97,8 @@ You can:
 * Replay events to another backend (once it's live)
 * Download payloads for offline testing
 * View signature headers to validate signing logic
+
+<Image src={stripeInspectrEvents} alt="Inspectr showing a captured Stripe payment event payload" class="docs-app-screenshot" />
 
 ---
 

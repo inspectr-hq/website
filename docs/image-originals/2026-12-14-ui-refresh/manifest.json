@@ -1,0 +1,468 @@
+{
+  "createdAt": "2026-12-14T21:05:04+01:00",
+  "reason": "Preserve website images before refreshing Inspectr UI screenshots for the subtle typography and color updates.",
+  "screenshots": [
+    {
+      "path": "public/screens/inspectr-app-1440x720.png",
+      "source": "docs/review/website-product-captures/apps-workspace-workspace--reference-request-history-1440x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/public/screens/inspectr-app-1440x720.png",
+      "oldSha256": "bc95edc04c4f1d9f8b5b9031c4de1d832e81ed4b578fcc5319cd6727dcf069b0",
+      "newSha256": "15b3aad0346fb1ed63fad11f57ab2d6513f05a29c468d555164250ea016a9c77"
+    },
+    {
+      "path": "public/screens/inspectr-app-1280x720.png",
+      "source": "docs/review/website-product-captures/apps-workspace-workspace--reference-request-history-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/public/screens/inspectr-app-1280x720.png",
+      "oldSha256": "799c6ec72a0d93c3061286df1b325e75e713963ba53344340e8323ea83a8df4c",
+      "newSha256": "158d0aff54d97001c68260ba730d12430128996e6f7f59153d4661df56284396"
+    },
+    {
+      "path": "public/screens/inspectr-app-1440x900.png",
+      "source": "docs/review/website-product-captures/apps-workspace-workspace--reference-request-history-1440x900-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/public/screens/inspectr-app-1440x900.png",
+      "oldSha256": "97e8340089598e217bf5a49f4a1ce0cbbe6fd19a9b4185972f7ab3ed8ce13f20",
+      "newSha256": "0deb7a36444b74c97304eeee78474da8a7a771b3cf581cb4cf13985e3db62a24"
+    },
+    {
+      "path": "public/screens/inspectr-app-v150.png",
+      "source": "docs/review/website-product-captures/apps-workspace-workspace--reference-request-history-1440x900-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/public/screens/inspectr-app-v150.png",
+      "oldSha256": "ecb5e0d1cc492bdae9ad454e35b4e17754975fb5778f2b3b8f38ba3a82179f11",
+      "newSha256": "0deb7a36444b74c97304eeee78474da8a7a771b3cf581cb4cf13985e3db62a24"
+    },
+    {
+      "path": "src/assets/docs/inspectr-app-v150.png",
+      "source": "docs/review/website-guide-captures/docs-website-guides--api-traffic-debugging-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/docs/inspectr-app-v150.png",
+      "oldSha256": "5ba1909cc0fca5f232f28fe1e90daa517a27fa3ae4253479682b11427f79a58e",
+      "newSha256": "bf4b0896fde1d11fe1746672686db99156a1c38b0e2a425c6cc5bbc8299eb275"
+    },
+    {
+      "path": "src/assets/examples/django-inspectr.png",
+      "source": "docs/review/website-example-captures/docs-website-examples--django-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/examples/django-inspectr.png",
+      "oldSha256": "c4267ce41b097306eac6de55b45fb0c132c2933e0ff79f3857cf96fbb4fb0fbc",
+      "newSha256": "c0e7b452a8902826c572479a4f968ef31797e8840a92bb040ac9f817af091757"
+    },
+    {
+      "path": "src/assets/examples/express-inspectr.png",
+      "source": "docs/review/website-example-captures/docs-website-examples--express-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/examples/express-inspectr.png",
+      "oldSha256": "33f92a692dc13d28773c531343fd50fa5496f373da136e42a9b738a815e200a0",
+      "newSha256": "f62e8fb648c7ee3ad3c62ba5118b0a731e5e24887efb78653baa86674a0e5f70"
+    },
+    {
+      "path": "src/assets/examples/fastapi-inspectr.png",
+      "source": "docs/review/website-example-captures/docs-website-examples--fast-api-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/examples/fastapi-inspectr.png",
+      "oldSha256": "c9a0c28b952bc1a7cbba7d7718248ae78c18b5c492f17609f04cdad516d158c9",
+      "newSha256": "621c7df2c12d222dda2d8ab031565b2f6e4c40ad5cb240b102d0273418282a87"
+    },
+    {
+      "path": "src/assets/examples/flask-inspectr.png",
+      "source": "docs/review/website-example-captures/docs-website-examples--flask-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/examples/flask-inspectr.png",
+      "oldSha256": "0e889ba79eeba63d396024ee6449d80ab52e8fd82bdd1765071424889fb6e1b8",
+      "newSha256": "4b1c5430c1525f4f2a98f133c484d44e84b7f8ecedf841d82370cad132e04769"
+    },
+    {
+      "path": "src/assets/examples/github-actions-inspectr.png",
+      "source": "docs/review/website-example-captures/docs-website-examples--git-hub-actions-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/examples/github-actions-inspectr.png",
+      "oldSha256": "638522a28f95dba85501401d6649ff5b9f4372a781c374336044cfe6729ad6bb",
+      "newSha256": "044e526f4515e8d580abbf95be24d69361c28aa05c160af25a0e2680b6eb3722"
+    },
+    {
+      "path": "src/assets/examples/java-spring-inspectr.png",
+      "source": "docs/review/website-example-captures/docs-website-examples--java-spring-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/examples/java-spring-inspectr.png",
+      "oldSha256": "9770f2ca7df98619cbf67b5d8485d21dccfd93a8e027e2d9d8dd502d4197091e",
+      "newSha256": "3be6cfec9dbb838cab7a355e2cd55aab05b4f1b77f29e8f4575b5060b6278041"
+    },
+    {
+      "path": "src/assets/examples/laravel-inspectr.png",
+      "source": "docs/review/website-example-captures/docs-website-examples--laravel-php-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/examples/laravel-inspectr.png",
+      "oldSha256": "77f4e724c3e66704609a3642aa10d2923458150b63bc5cb035f36e88fcfd54f3",
+      "newSha256": "a41a036acbd56ab82e1146d4f4d074b38a76c7b86a84f82cd7b5ad1116bd851a"
+    },
+    {
+      "path": "src/assets/examples/php-inspectr.png",
+      "source": "docs/review/website-example-captures/docs-website-examples--php-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/examples/php-inspectr.png",
+      "oldSha256": "c537301a9616c6cd2d370ce3845abeabe7ec335a45af0b1258255f173866b278",
+      "newSha256": "46ef83cdabf7be4e1a1a46edaf2b99e303346c5e831643d36afd45f40835fd33"
+    },
+    {
+      "path": "src/assets/examples/postman-newman-bruno-inspectr.png",
+      "source": "docs/review/website-example-captures/docs-website-examples--postman-newman-bruno-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/examples/postman-newman-bruno-inspectr.png",
+      "oldSha256": "cce4173b9656b4f664190d0e137dacb60a71adb02e2919109b03709eff2f04ea",
+      "newSha256": "2d9786a4fee2a983421719921279ad6060e87efa4acdac9183c2be2a43a1c20d"
+    },
+    {
+      "path": "src/assets/guides/dotnet-inspectr-proxy.png",
+      "source": "docs/review/website-example-captures/docs-website-examples--dot-net-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/guides/dotnet-inspectr-proxy.png",
+      "oldSha256": "539739b6ef9edc39595c8ed769cf79e88a8f4b6f6bf93d6f656996a708ccdeca",
+      "newSha256": "b2498342281ee82eb4ade329577babdf4e11fb8cb7b65f5083077027ce1ce30e"
+    },
+    {
+      "path": "src/assets/guides/n8n_webhook_inspectr.png",
+      "source": "docs/review/website-example-captures/docs-website-examples--n-8-n-workflow-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/guides/n8n_webhook_inspectr.png",
+      "oldSha256": "8d688dd54e2be5c466163caa6acb09984dd7b61d04b1172e29d3a61c3a61e7a6",
+      "newSha256": "733d63b32affc1f5c4fc8d40970a8cce62b71b370166bbe93ce23268c33a1746"
+    },
+    {
+      "path": "src/assets/guides/ollama_inspectr_request.png",
+      "source": "docs/review/website-example-captures/docs-website-examples--ollama-llm-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/guides/ollama_inspectr_request.png",
+      "oldSha256": "989f4c0a1831e067ad1e3021d7b57eca23abefb333e771fd93b9a726d52d9fef",
+      "newSha256": "01be36c8ca736862f333f4384ba8075faba68bf1c8a92a56048a70835d910ff7"
+    },
+    {
+      "path": "src/assets/guides/ollama_inspectr_response.png",
+      "source": "docs/review/website-example-captures/docs-website-examples--ollama-response-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/guides/ollama_inspectr_response.png",
+      "oldSha256": "3a311ddd45fac67d524df6f88c3d43a8df536ddcaac2c32da6a4e1cc1bff6750",
+      "newSha256": "e7de17685b0f5c58508e13b54faf759c1106dd184f7c6822118d0e08c6e39c1e"
+    },
+    {
+      "path": "src/assets/guides/onprem_inspectr_health_request.png",
+      "source": "docs/review/website-example-captures/docs-website-examples--on-prem-restapi-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/guides/onprem_inspectr_health_request.png",
+      "oldSha256": "8beff35bba6fae72a520fde6d10014aa93782ed7f666940773fe2e8ae210dab0",
+      "newSha256": "176a53bbb258d53bcdba58f7e4d6adb48be944937db3c1eca1e75b1dc4262a3e"
+    },
+    {
+      "path": "src/assets/guides/generic-webhook-inspectr.png",
+      "source": "docs/review/website-example-captures/docs-website-examples--generic-webhooks-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/guides/generic-webhook-inspectr.png",
+      "oldSha256": "5c21ecc37f96e81acc53af2e6a69b3bb9d7c01724ebf4027a143b54811bf8cfc",
+      "newSha256": "4e7d833995f4b1549f0d218b3cc3c7ad1e91806fa4077ec71d3ebf4df99ab9ae"
+    },
+    {
+      "path": "src/assets/guides/stripe-inspectr-events.png",
+      "source": "docs/review/website-example-captures/docs-website-examples--stripe-webhooks-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/guides/stripe-inspectr-events.png",
+      "oldSha256": "16114f6fb7f1c891d8715cd7138ddd2e943dcd39fa9c9cd493056a15ddac7e87",
+      "newSha256": "4d6ca91fd4876e7a9e4150ca9a4cf0e9bd03546cf8f29d6c59b0c325f07a0f1b"
+    },
+    {
+      "path": "src/assets/guides/remote-api-inspectr.png",
+      "source": "docs/review/website-guide-captures/docs-website-guides--proxy-public-api-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/guides/remote-api-inspectr.png",
+      "oldSha256": "ea40d7b899fbdc5447ea3a1155e9cd66ae69cb33d042d94e397555c867462243",
+      "newSha256": "5ba1caff943ad3e0dd62530ed6f0b82388d5b6ef5404d5f97a56abf6dce18621"
+    },
+    {
+      "path": "src/assets/features/mcp/mcp-info-01.png",
+      "source": "docs/review/website-example-captures/docs-website-examples--mcp-server-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/mcp/mcp-info-01.png",
+      "oldSha256": "9bf6dee246ffbf6c79fb812f20326dd18e40f7932c10180fd0dc3330314a8d1c",
+      "newSha256": "ff2264e17e7d8f5e5adb936dad0156ab9c9acde2f074c8d236d265d9c453f611"
+    },
+    {
+      "path": "src/assets/features/mcp/mcp-tool-list-openai.png",
+      "source": "docs/review/website-example-captures/docs-website-examples--mcp-server-open-ai-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/mcp/mcp-tool-list-openai.png",
+      "oldSha256": "969fd43c720d7f448cc0108e46be5f2a967c4c6d6e90e3e64cecf4c03c114628",
+      "newSha256": "b56a9c40c5ac25863e100a847e54e1cc962d3d612bc73cb6f441117cc5313ba8"
+    },
+    {
+      "path": "src/assets/features/mcp/mcp-tracing-example.png",
+      "source": "docs/review/website-ui-captures/apps-workspace-workspace--mcp-examples-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/mcp/mcp-tracing-example.png",
+      "oldSha256": "55748cbb8b5fe713e3af65cdc2c5e5b2e3b6c8965edfdd56384fb70079532644",
+      "newSha256": "dc663503668905054885803ce1309997fba92fa6cdd673ca176729fa00a911a6"
+    },
+    {
+      "path": "src/assets/features/mcp/mcp-trace-01.png",
+      "source": "docs/review/website-ui-captures/apps-tracing-tracingapp--rich-mcp-workflow-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/mcp/mcp-trace-01.png",
+      "oldSha256": "92149c7f41980ba0765dea0e4a7c5c64d4fdf12f98623ec8cab0f348488969e9",
+      "newSha256": "76880ab78c3a76455a8a29d5cf8cbd7e5bd821db09334cb9a3773c52e3dbafb8"
+    },
+    {
+      "path": "src/assets/features/mcp/mcp-trace-01-dark.png",
+      "source": "docs/review/website-ui-captures/apps-tracing-tracingapp--rich-mcp-workflow-1280x720-dark.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/mcp/mcp-trace-01-dark.png",
+      "oldSha256": "8497db00dd2b0c41a1bfc733168a0fbc9076ec878697bf5df3c721a1caf7d96d",
+      "newSha256": "f102ad1421f078c4a3fbeb204e614658cf5940002c30048a479c7f7430da2c21"
+    },
+    {
+      "path": "src/assets/features/mcp/mcp-tracing-toollist.png",
+      "source": "docs/review/website-ui-captures/apps-tracing-tracingapp--rich-mcp-workflow-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/mcp/mcp-tracing-toollist.png",
+      "oldSha256": "b0aad979f89ea9356db885162f09bff8672c3f187f5c1a683b0c284f783719d8",
+      "newSha256": "76880ab78c3a76455a8a29d5cf8cbd7e5bd821db09334cb9a3773c52e3dbafb8"
+    },
+    {
+      "path": "src/assets/features/mcp/mcp-tracing-toollist-dark.png",
+      "source": "docs/review/website-ui-captures/apps-tracing-tracingapp--rich-mcp-workflow-1280x720-dark.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/mcp/mcp-tracing-toollist-dark.png",
+      "oldSha256": "8497db00dd2b0c41a1bfc733168a0fbc9076ec878697bf5df3c721a1caf7d96d",
+      "newSha256": "f102ad1421f078c4a3fbeb204e614658cf5940002c30048a479c7f7430da2c21"
+    },
+    {
+      "path": "src/assets/features/mcp/mcp-token-tracing.png",
+      "source": "docs/review/website-ui-captures/apps-tracing-tracingapp--rich-mcp-workflow-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/mcp/mcp-token-tracing.png",
+      "oldSha256": "9850e5bc91e7df024e83e6cdb1c15489244529162252aba9125718dcb8407318",
+      "newSha256": "76880ab78c3a76455a8a29d5cf8cbd7e5bd821db09334cb9a3773c52e3dbafb8"
+    },
+    {
+      "path": "src/assets/features/mcp/mcp-tokens.png",
+      "source": "docs/review/website-ui-captures/apps-tracing-tracingapp--rich-mcp-workflow-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/mcp/mcp-tokens.png",
+      "oldSha256": "375ffc77c04260bb6efe888ec677d0ecfbefe212684b1cde1fc221ba790b61a3",
+      "newSha256": "76880ab78c3a76455a8a29d5cf8cbd7e5bd821db09334cb9a3773c52e3dbafb8"
+    },
+    {
+      "path": "src/assets/features/mcp/mcp-details.png",
+      "source": "docs/review/website-ui-captures/components-operations-requestdetailspanel--rich-mcp-tool-call-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/mcp/mcp-details.png",
+      "oldSha256": "77aed9e5561cbd73d99efe674c9ce97e335f02119ba0204c5012430bd24fa156",
+      "newSha256": "b4be94b344d6c15ee309116ac983a88738d73c242ee1ea1a75dadef0bbfc2f42"
+    },
+    {
+      "path": "src/assets/features/mcp/mcp-content-items.png",
+      "source": "docs/review/website-ui-captures/components-operations-requestdetailspanel--rich-mcp-tool-call-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/mcp/mcp-content-items.png",
+      "oldSha256": "71b926b54c4ccaacd384d9d2f27dba38eab338ef5fc00c53e2079adb09619f58",
+      "newSha256": "b4be94b344d6c15ee309116ac983a88738d73c242ee1ea1a75dadef0bbfc2f42"
+    },
+    {
+      "path": "src/assets/features/mcp/mcp-content-items-dark.png",
+      "source": "docs/review/website-ui-captures/components-operations-requestdetailspanel--rich-mcp-tool-call-1280x720-dark.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/mcp/mcp-content-items-dark.png",
+      "oldSha256": "9d2de0cf47bf4474e4fecab31bdaf3941f769f1e6f909b1f1b443bc2cd13877e",
+      "newSha256": "e795667d633d05efddaedc69faae27cc83a1e3e5bd2e3d60a74e95d83c35555e"
+    },
+    {
+      "path": "src/assets/features/mcp/mcp-fetch-tool-compact.png",
+      "source": "docs/review/website-ui-captures/components-operations-requestdetailspanel--rich-mcp-tool-call-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/mcp/mcp-fetch-tool-compact.png",
+      "oldSha256": "f4ef73f2915997827baef92c4c4a43d1047bbd5292e8bd76746cd0736bd9b74c",
+      "newSha256": "b4be94b344d6c15ee309116ac983a88738d73c242ee1ea1a75dadef0bbfc2f42"
+    },
+    {
+      "path": "src/assets/features/mcp/mcp-tool-list.png",
+      "source": "docs/review/website-ui-captures/components-mcp-mcpcontent--tools-list-operation-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/mcp/mcp-tool-list.png",
+      "oldSha256": "d48fb271bdee75d2eeea738732411ef6d674fa605d38ec5cc434d52f89b631f1",
+      "newSha256": "a3bd8c3697e2c18eea38af61d88444f4771526bce5e6caacdc27aabd70878e14"
+    },
+    {
+      "path": "src/assets/features/mcp/mcp-info-02.png",
+      "source": "docs/review/website-ui-captures/components-mcp-mcpcontent--tools-list-operation-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/mcp/mcp-info-02.png",
+      "oldSha256": "10634a25e2059a2aa41180b66600c9351a92bec448de2c0457468bcec4d0803f",
+      "newSha256": "a3bd8c3697e2c18eea38af61d88444f4771526bce5e6caacdc27aabd70878e14"
+    },
+    {
+      "path": "src/assets/features/mcp/mcp-tool-fetch.png",
+      "source": "docs/review/website-ui-captures/components-mcp-mcpcontent--tools-call-structured-output-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/mcp/mcp-tool-fetch.png",
+      "oldSha256": "4408c7f7acec7fa61faef36cd42d7ba60596c2cfef47e69b21f82f81a8b13b66",
+      "newSha256": "db00d4c6df8c462a3fe26f157a1d9b42d5837d7e089e2ea7bc3ee00853041df9"
+    },
+    {
+      "path": "src/assets/features/tracing/tracing-insights.png",
+      "source": "docs/review/website-ui-captures/apps-tracing-tracingapp--observed-trend-miner-trace-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/tracing/tracing-insights.png",
+      "oldSha256": "d5dc5d6a34bdca76111fa7118ba11e89088ffc3ad651472403fb1966b9a34a5b",
+      "newSha256": "1e7b8cffca9bf139f88bb33889926e6fbcfa08a0876703405deeb5437372a86b"
+    },
+    {
+      "path": "src/assets/features/tracing/tracing-list.png",
+      "source": "docs/review/website-ui-captures/apps-tracing-tracingapp--large-trace-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/tracing/tracing-list.png",
+      "oldSha256": "f8bc2a8b19e50fc0d18d4dfeec8ca4c19e887a70e973d39dee6bf4222def0cf8",
+      "newSha256": "d65aaeeeb175298f8aa1510338ccb68a4d425a8ab7b0ae83dedc0d53f7e677ea"
+    },
+    {
+      "path": "src/assets/features/statistics/statistics-overview.png",
+      "source": "docs/review/website-ui-captures/apps-workspace-workspace--statistics-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/statistics/statistics-overview.png",
+      "oldSha256": "8f72d4bcd30619e16c3d9b5003800474ed3ad3f3c3f21279ac31ea27f273c492",
+      "newSha256": "ec5cdad3e8db8a7069cbf6ef679259582f40362e94ec51ed70d480b373d9174d"
+    },
+    {
+      "path": "src/assets/features/rules/rules-overview.png",
+      "source": "docs/review/website-ui-captures/apps-rules-rulesapp--populated-workspace-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/rules/rules-overview.png",
+      "oldSha256": "2175af0edea1c4707e34229c0cb81325a69d57605e66f221dfd9d4e7d3a10ea5",
+      "newSha256": "5ef06aa360b1b321b97f142f23d0c900c634f59de4e86f4dc63ddc9199289e47"
+    },
+    {
+      "path": "src/assets/features/rules/rules-create.png",
+      "source": "docs/review/website-ui-captures/components-rules-rulesbuilderpanel--create-rule-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/rules/rules-create.png",
+      "oldSha256": "4c88cd2860366e7479cc87e48533f50d1abd7f8ab941cdaf23d1858231782b38",
+      "newSha256": "ff7397e3909ab0c4f1063f4e571c0e90380da10f7f96f27f582a49eaf7115fa0"
+    },
+    {
+      "path": "src/assets/features/rules/rules-form.png",
+      "source": "docs/review/website-ui-captures/components-rules-rulesbuilderpanel--editing-rule-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/rules/rules-form.png",
+      "oldSha256": "959fc855d38f41e9ec42a156a4d50fb8994852d865c1795d66d17a1aac27bd18",
+      "newSha256": "c67d9d77e9c2ad34d352d704d460cd32e3e7e70afe4aa9d9ba8f49ff5225842b"
+    },
+    {
+      "path": "src/assets/features/rules/rules-import.png",
+      "source": "docs/review/website-ui-captures/components-rules-dialogs--import-yaml-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/rules/rules-import.png",
+      "oldSha256": "3264435a0d1fc2271858c9478dc81c674d8a94ad4133cc6dec4ab54445f22deb",
+      "newSha256": "20b05bb6fb034c1fab281faa879d14ed872ee1f3a6058056b5cd62d7d7f63c0a"
+    },
+    {
+      "path": "src/assets/features/rules/rules-templates.png",
+      "source": "docs/review/website-ui-captures/components-rules-dialogs--templates-large-catalog-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/rules/rules-templates.png",
+      "oldSha256": "ae0d56e0a6b4442751e4751489161bb5f8227f836c4676ecf850e4834a3cfad3",
+      "newSha256": "4866edebc50e081cee81c9e6e0dc810a6d565a8e0fc1959261f646cc3a6a6dcd"
+    },
+    {
+      "path": "src/assets/features/rules/tag-history-filter.png",
+      "source": "docs/review/website-ui-captures/components-operations-requestlistsidepanel--active-filters-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/rules/tag-history-filter.png",
+      "oldSha256": "947210fce9d9bf5c0b0ea8fd686bbcdbae5ce771c42944eee2ff6699872e6cef",
+      "newSha256": "dd331f2246ce00aed2366476501efafdfe4b3819240cfe69d69b4c942f1f1d8f"
+    },
+    {
+      "path": "src/assets/features/rules/tag-request-details.png",
+      "source": "docs/review/website-ui-captures/apps-workspace-workspace--website-api-versions-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/rules/tag-request-details.png",
+      "oldSha256": "713da4c06dea65cbcd1211cf9884cf70bc5411682e6093d4a6c2458d53990df0",
+      "newSha256": "a03d93900a636eab4b9c1727fbcf13d9d8d3ba71a1fdc929d99e6130549d8205"
+    },
+    {
+      "path": "src/assets/features/rules/tag-statistics-filter.png",
+      "source": "docs/review/website-ui-captures/apps-workspace-workspace--statistics-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/rules/tag-statistics-filter.png",
+      "oldSha256": "296e896d51e6269ccfb0ea88937dd9960c4ff69ad6c76366e28b4b2431cc4762",
+      "newSha256": "ec5cdad3e8db8a7069cbf6ef679259582f40362e94ec51ed70d480b373d9174d"
+    },
+    {
+      "path": "src/assets/features/export-import/export-modal.png",
+      "source": "docs/review/website-ui-captures/components-operations-operationdatadialogs--export-operations-ready-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/export-import/export-modal.png",
+      "oldSha256": "62fd8a25c0a8c770cfdd62b612db86a3f6a0f07935c63c54919985757856f99c",
+      "newSha256": "d6889711a6751cb47c8fc6b57ee837b878a74b998f92a9c5afec0e6eed4f3860"
+    },
+    {
+      "path": "src/assets/features/export-import/export-modal-presets.png",
+      "source": "docs/review/website-ui-captures/components-operations-operationdatadialogs--export-operations-ready-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/export-import/export-modal-presets.png",
+      "oldSha256": "ae418124b5dddf00da2838516d37796954d8e15b06c53eabb69a8337742ce4ef",
+      "newSha256": "d6889711a6751cb47c8fc6b57ee837b878a74b998f92a9c5afec0e6eed4f3860"
+    },
+    {
+      "path": "src/assets/features/export-import/export-custom-modal.png",
+      "source": "docs/review/website-ui-captures/components-operations-operationdatadialogs--export-operations-ready-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/export-import/export-custom-modal.png",
+      "oldSha256": "2687ce2cf44b46dc0b04e2ae32f4731a786dffda08d50a3118ac8efa24813c37",
+      "newSha256": "d6889711a6751cb47c8fc6b57ee837b878a74b998f92a9c5afec0e6eed4f3860"
+    },
+    {
+      "path": "src/assets/features/export-import/import.png",
+      "source": "docs/review/website-ui-captures/components-operations-operationdatadialogs--import-ready-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/export-import/import.png",
+      "oldSha256": "7d68ade476d4fb347b3e0b329eae75aebb125778cf2f9292f00235f92e74fd51",
+      "newSha256": "502cefbf0015eee5c75203f3b706654d4a06291922ef9105f670342021258f3c"
+    },
+    {
+      "path": "src/assets/features/export-import/export-record-mode.png",
+      "source": "docs/review/website-ui-captures/components-operations-operationdatadialogs--export-recording-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/export-import/export-record-mode.png",
+      "oldSha256": "cbfbbb7e5c3a8891c1dfdaf6a5b81e57a908cbede3376645c63e253d3291b225",
+      "newSha256": "35f31f0b0bb059bc41fe1ebb4887392e6baf8a544369d66a2b7792a10c072232"
+    },
+    {
+      "path": "src/assets/features/export-import/export-recording.png",
+      "source": "docs/review/website-ui-captures/components-operations-operationdatadialogs--export-recording-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/export-import/export-recording.png",
+      "oldSha256": "c3642b2b7aac9a0ccf31138519bd1bc3f67de09a7ebdadac9ab2ac00040ab4d0",
+      "newSha256": "35f31f0b0bb059bc41fe1ebb4887392e6baf8a544369d66a2b7792a10c072232"
+    },
+    {
+      "path": "src/assets/features/mcp-server/setting-mcp-server-local.png",
+      "source": "docs/review/website-ui-captures/apps-settings-settingsapp--mcp-server-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/mcp-server/setting-mcp-server-local.png",
+      "oldSha256": "b0a0e4cb8e2dd833b2cd5c6b827133e71403252996507a79f19526ed19846ca2",
+      "newSha256": "d6b7ff132079f08420b3e0a260fc00cd78f07a480772280fc008f2d48ab17535"
+    },
+    {
+      "path": "src/assets/features/mcp-server/setting-mcp-server-expose.png",
+      "source": "docs/review/website-ui-captures/apps-settings-settingsapp--expose-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/mcp-server/setting-mcp-server-expose.png",
+      "oldSha256": "8e676d54bc317720c5a349980a6fbb1a9bd30c784543c668c2c63130db8818b2",
+      "newSha256": "3950032e08e41ded41bd9e4f31a59833383312859e005aa706b9c71ce6708050"
+    },
+    {
+      "path": "src/assets/guides/settings-guard.png",
+      "source": "docs/review/website-ui-captures/apps-settings-settingsapp--authentication-guard-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/guides/settings-guard.png",
+      "oldSha256": "5dfe8ea6bef833b49dfd9af1b0412fcbdc375a983e428a7b549b0c3ca465b79d",
+      "newSha256": "8a038383bead821f05b32535bbef742a4e0204f1412ed31e16cdf6d452de1c33"
+    },
+    {
+      "path": "src/assets/guides/mcp-inspectr.png",
+      "source": "docs/review/website-ui-captures/apps-settings-settingsapp--mcp-server-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/guides/mcp-inspectr.png",
+      "oldSha256": "0579e53ca103d7fe0678989f9d075ac2f9ba345110b50b760f54970a87ce0f70",
+      "newSha256": "d6b7ff132079f08420b3e0a260fc00cd78f07a480772280fc008f2d48ab17535"
+    },
+    {
+      "path": "src/assets/guides/inspectr-expose.png",
+      "source": "docs/review/website-ui-captures/apps-settings-settingsapp--expose-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/guides/inspectr-expose.png",
+      "oldSha256": "9344b62fe15fc80da75e79aa6ce9fc89c35f064cc135d05abaf47b27750fb8f6",
+      "newSha256": "3950032e08e41ded41bd9e4f31a59833383312859e005aa706b9c71ce6708050"
+    },
+    {
+      "path": "src/assets/guides/mcp-openai-inspectr-expose.png",
+      "source": "docs/review/website-ui-captures/apps-settings-settingsapp--expose-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/guides/mcp-openai-inspectr-expose.png",
+      "oldSha256": "f235ee96096f3fc2a4372f288ed7fdd601ff66854747b10e962ff6a37152ed3e",
+      "newSha256": "3950032e08e41ded41bd9e4f31a59833383312859e005aa706b9c71ce6708050"
+    },
+    {
+      "path": "src/assets/guides/mcp-openai-inspectr-expose2.png",
+      "source": "docs/review/website-ui-captures/apps-settings-settingsapp--expose-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/guides/mcp-openai-inspectr-expose2.png",
+      "oldSha256": "c182912f41eed0bf232479aa0e58263ee320c8b8f7b2413799d634c25090d105",
+      "newSha256": "3950032e08e41ded41bd9e4f31a59833383312859e005aa706b9c71ce6708050"
+    },
+    {
+      "path": "src/assets/guides/fastmcp/inspectr-mcp.png",
+      "source": "docs/review/website-example-captures/docs-website-examples--fast-mcp-server-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/guides/fastmcp/inspectr-mcp.png",
+      "oldSha256": "fdcd04b54868fbc8fb347ef6b071939e8e2985664f990ac6f28c5e24b36e7fb7",
+      "newSha256": "47979c62da031a442e04fa901f8613f9a636112077cfe2019de63b8ea0fb687c"
+    },
+    {
+      "path": "src/assets/guides/fastmcp/inspectr-response.png",
+      "source": "docs/review/website-example-captures/docs-website-examples--fast-mcp-server-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/guides/fastmcp/inspectr-response.png",
+      "oldSha256": "f231e79d0ffede466f46b53c326a30c39ea6f99254311e9de43bdf221c4ab57e",
+      "newSha256": "47979c62da031a442e04fa901f8613f9a636112077cfe2019de63b8ea0fb687c"
+    },
+    {
+      "path": "src/assets/guides/fastmcp/inspectr-tracing.png",
+      "source": "docs/review/website-ui-captures/apps-tracing-tracingapp--rich-mcp-workflow-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/guides/fastmcp/inspectr-tracing.png",
+      "oldSha256": "49b5f6b98a43587cf3290a33beb183b63891c9298151c6c349f83a387df0e022",
+      "newSha256": "76880ab78c3a76455a8a29d5cf8cbd7e5bd821db09334cb9a3773c52e3dbafb8"
+    },
+    {
+      "path": "src/assets/features/rules/tag-statistics-compare.png",
+      "source": "docs/review/website-ui-captures/apps-dashboard-dashboardapp--compare-1280x720-light.png",
+      "backup": "docs/image-originals/2026-12-14-ui-refresh/src/assets/features/rules/tag-statistics-compare.png",
+      "oldSha256": "741ab94e2be0bf4effb89282e6e56e57169d17cd9b56f91a40327295dc83d476",
+      "newSha256": "e749c5e6f755ee72a78f21c098f3ad2a4afb4460c68013c1178eed7e67ad99cc"
+    }
+  ]
+}

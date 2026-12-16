@@ -1,0 +1,9 @@
+{
+  "reason": "Replace the full workspace capture in the FastMCP MCP Insights section with a focused MCP request detail panel screenshot.",
+  "source": "/Users/tim.haselaars/Sites/req-inspector/apps/inspectr-ui/docs/review/website-ui-captures/components-operations-requestdetailspanel--fast-mcp-weather-details-1280x720-light.png",
+  "target": "/Users/tim.haselaars/Sites/req-inspector/website2/src/assets/guides/fastmcp/inspectr-mcp.png",
+  "backup": "/Users/tim.haselaars/Sites/req-inspector/website2/docs/image-originals/2026-12-15-fastmcp-detail-panel/inspectr-mcp.png",
+  "source_sha256": "a49d0c3a2591aef5a0e6012e989316afcbbbb1e54af99c06282642f8f2457d5a",
+  "previous_target_sha256": "47979c62da031a442e04fa901f8613f9a636112077cfe2019de63b8ea0fb687c",
+  "updated_target_sha256": "a49d0c3a2591aef5a0e6012e989316afcbbbb1e54af99c06282642f8f2457d5a"
+}

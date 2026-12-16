@@ -1,0 +1,34 @@
+---
+import AgentCaptureDemo from './AgentCaptureDemo.astro';
+import IconArrowRight from '../assets/icons/icon_arrow_right.svg';
+---
+
+<section id="agent-debugging" aria-labelledby="agent-debugging-title" class="bg-brand-dark py-16 sm:py-24">
+  <div class="mx-auto grid max-w-7xl items-center gap-8 px-4 sm:px-6 lg:grid-cols-[5fr_6fr] lg:gap-16 lg:px-8">
+    <div>
+      <h2 id="agent-debugging-title" class="max-w-[18ch] text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">
+        Give your coding agent real API traffic
+      </h2>
+      <p class="mt-5 max-w-lg text-base leading-relaxed text-gray-300 sm:text-lg">
+        Connect your agent to Inspectr’s MCP server so it can inspect captured API requests, responses, and MCP tool calls. After a code change, it can compare the next run with the original.
+      </p>
+      <div class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3">
+        <a
+          href="/for-agents/"
+          class="inline-flex min-h-11 items-center gap-2 rounded-lg bg-brand-primary px-4 py-2 text-sm font-semibold text-brand-dark transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-primary"
+        >
+          Connect Inspectr with agents
+          <IconArrowRight aria-hidden="true" class="size-4 shrink-0" />
+        </a>
+        <a
+          href="/mcp-insights/"
+          class="inline-flex min-h-11 items-center rounded-sm text-sm font-semibold text-gray-300 underline decoration-gray-500 underline-offset-4 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-primary"
+        >
+          Explore MCP Insights
+        </a>
+      </div>
+    </div>
+
+    <AgentCaptureDemo compact />
+  </div>
+</section>

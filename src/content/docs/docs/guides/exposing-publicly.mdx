@@ -5,6 +5,8 @@ description: Expose your local service to the public internet with Inspectr Ingr
 
 import RelatedLink from '../../../../components/RelatedLink.jsx';
 import FlowIngress from '../../../../components/DocFlows/FlowIngress.jsx';
+import { Image } from 'astro:assets';
+import exposingPubliclyResponse from '../../../../assets/guides/exposing-publicly/inspectr-public-ingress-response.png';
 
 [//]: # (# Exposing Services Publicly with Inspectr Ingress)
 
@@ -65,6 +67,8 @@ curl https://my-api.in-spectr.dev/api/hello
 * Requests are forwarded to your local backend
 * All traffic is logged in the terminal and UI
 * Works seamlessly with webhooks, HTTP clients, or external services
+
+<Image src={exposingPubliclyResponse} alt="Inspectr showing a request received through the public ingress URL and its response" class="docs-app-screenshot" />
 
 ---
 

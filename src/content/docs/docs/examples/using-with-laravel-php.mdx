@@ -3,7 +3,9 @@ title: Using Inspectr with Laravel PHP
 description: Capture and inspect requests to a Laravel backend
 ---
 
+import { Image } from 'astro:assets';
 import { FlowBase, FlowIngress } from '../../../../components/DocFlows/FlowLaravel.jsx';
+import laravelCapture from '../../../../assets/examples/laravel-inspectr.png';
 
 <FlowBase client:only="react" />
 
@@ -95,6 +97,9 @@ In the Inspectr App:
 * Watch live traffic from frontend clients or third-party systems
 * Replay webhook requests directly to Laravel
 * See request payloads, headers, methods, and status codes
+
+
+<Image src={laravelCapture} alt="Inspectr showing a captured Laravel API response" class="docs-app-screenshot" />
 
 ---
 

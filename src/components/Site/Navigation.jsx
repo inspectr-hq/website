@@ -13,10 +13,10 @@ export default function Navigation() {
         <div className="flex items-center justify-between h-16">
           <a href="/" className="flex items-center gap-2">
             <img src="/brand/inspectr_brand_logo.png" alt="Inspectr Logo" className="h-8 w-auto" />
-            <span className="font-bold text-xl">Inspectr</span>
+            <span className="hidden xl:inline font-bold text-xl">Inspectr</span>
           </a>
 
-          <div className="hidden lg:flex items-center gap-8">
+          <div className="hidden lg:flex items-center gap-4 xl:gap-8">
             <a
               href="/#features"
               className="text-gray-300 hover:text-brand-primary transition-colors"
@@ -24,10 +24,10 @@ export default function Navigation() {
               Features
             </a>
             <a
-              href="/#solutions"
+              href="/for-agents/"
               className="text-gray-300 hover:text-brand-primary transition-colors"
             >
-              Solutions
+              AI Agents
             </a>
             <a
               href="/use-cases/"
@@ -86,10 +86,10 @@ export default function Navigation() {
               Features
             </a>
             <a
-              href="/#solutions"
+              href="/for-agents/"
               className="block text-gray-300 hover:text-brand-primary transition-colors"
             >
-              Solutions
+              AI Agents
             </a>
             <a
               href="/use-cases/"
